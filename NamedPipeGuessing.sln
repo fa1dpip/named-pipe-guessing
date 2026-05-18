@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Master", "Master\Master.csproj", "{DBE350AF-7C71-48C2-9A01-327B313511AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Agent", "Agent\Agent.csproj", "{A549624F-C43E-457D-A00E-A8422F09B429}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PipeGuessing.Common", "PipeGuessing.Common\PipeGuessing.Common.csproj", "{6E99647D-FE76-4C68-9425-4E039E499296}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBE350AF-7C71-48C2-9A01-327B313511AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBE350AF-7C71-48C2-9A01-327B313511AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBE350AF-7C71-48C2-9A01-327B313511AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBE350AF-7C71-48C2-9A01-327B313511AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A549624F-C43E-457D-A00E-A8422F09B429}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A549624F-C43E-457D-A00E-A8422F09B429}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A549624F-C43E-457D-A00E-A8422F09B429}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A549624F-C43E-457D-A00E-A8422F09B429}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E99647D-FE76-4C68-9425-4E039E499296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E99647D-FE76-4C68-9425-4E039E499296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E99647D-FE76-4C68-9425-4E039E499296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E99647D-FE76-4C68-9425-4E039E499296}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
